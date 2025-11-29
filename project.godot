@@ -1,0 +1,36 @@
+config_version=5
+
+[application]
+
+config/name="ARVR template"
+run/main_scene="uid://2wrtva36bsv5"
+config/features=PackedStringArray("4.5", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*res://scripts/global.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/minimize_html_build/plugin.cfg")
+
+[layer_names]
+
+2d_physics/layer_1="statues"
+3d_physics/layer_1="interactable"
+2d_physics/layer_2="triggers"
+3d_physics/layer_2="grabbable"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+
+[xr]
+
+openxr/enabled=true
+openxr/form_factor=1
+openxr/view_configuration=0
+shaders/enabled=true
